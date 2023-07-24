@@ -273,3 +273,45 @@ Short selling can be a risky investment strategy, and you should only do it if y
 I hope this helps!
 ```
 
+...
+
+...
+
+...
+
+ERRORs/Bugs:
+# Me to Bard AI from google
+```
+I asked you for `risk tolerance is medium show me now what is a medium risk stocks to short sell if any opportunity exits now` and you said `
+Sure, here are some medium-risk stocks that could be good candidates for short selling:
+
+Meta Platforms: Meta Platforms is the parent company of Facebook, Instagram, and WhatsApp. The company has been facing increasing scrutiny from regulators around the world, and its stock price has been declining in recent months.
+Twitter: Twitter is a social media platform that has been struggling to grow its user base. The company has also been facing criticism for its moderation policies, and its stock price has been declining in recent months.
+Roblox: Roblox is a gaming platform that has been popular with children and teenagers. However, the company has been facing increasing competition from other gaming platforms, and its stock price has been declining in recent months.
+It is important to do your own research before short selling any stock. You should consider the company's financial health, its competitive landscape, and its future prospects. You should also consider your own risk tolerance and investment goals.
+
+Here are some things to keep in mind when short selling stocks with medium risk:
+
+The potential profit is limited to the amount of the stock price decline.
+The potential loss is theoretically unlimited.
+Short selling can be a risky investment strategy, and you should only do it if you are comfortable with the risks involved.
+I hope this helps!`
+```
+## <img src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" data-canonical-src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" width="25" height="25" /> Google Bard
+```
+
+You are correct. I apologize for the error. Twitter is no longer a publicly traded company, so it is not possible to short sell the stock. I have removed Twitter from the list of medium-risk stocks that I provided.
+
+Here are the updated list of medium-risk stocks that could be good candidates for short selling:
+
+Meta Platforms: Meta Platforms is the parent company of Facebook, Instagram, and WhatsApp. The company has been facing increasing scrutiny from regulators around the world, and its stock price has been declining in recent months.
+Roblox: Roblox is a gaming platform that has been popular with children and teenagers. However, the company has been facing increasing competition from other gaming platforms, and its stock price has been declining in recent months.
+It is important to do your own research before short selling any stock. You should consider the company's financial health, its competitive landscape, and its future prospects. You should also consider your own risk tolerance and investment goals.
+
+Here are some things to keep in mind when short selling stocks with medium risk:
+
+The potential profit is limited to the amount of the stock price decline.
+The potential loss is theoretically unlimited.
+Short selling can be a risky investment strategy, and you should only do it if you are comfortable with the risks involved.
+I hope this helps!
+```
