@@ -299,7 +299,6 @@ I hope this helps!`
 ```
 ## <img src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" data-canonical-src="https://www.gstatic.com/lamda/images/sparkle_resting_v2_darkmode_2bdb7df2724e450073ede.gif" width="25" height="25" /> Google Bard
 ```
-
 You are correct. I apologize for the error. Twitter is no longer a publicly traded company, so it is not possible to short sell the stock. I have removed Twitter from the list of medium-risk stocks that I provided.
 
 Here are the updated list of medium-risk stocks that could be good candidates for short selling:
